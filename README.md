@@ -26,6 +26,7 @@
 * [RTP](https://github.com/OpenNuvoton/MA35D1_RTP_BSP)
 * [Non-OS BSP](https://github.com/OpenNuvoton/MA35D1_NonOS_BSP)
 * [RT-Thread](https://github.com/OpenNuvoton/sdk-bsp-numaker-hmi-ma35d1)
+* [OpenWrt-25.12](https://github.com/OpenNuvoton/Nuvoton-OpenWrt-25.12)
 * [OpenWrt-24.10](https://github.com/OpenNuvoton/Nuvoton-OpenWrt-24.10)
 * [OpenWrt-22.03](https://github.com/OpenNuvoton/Nuvoton-OpenWrt-22.03)
 * [NuWriter](https://github.com/OpenNuvoton/MA35D1_NuWriter)
