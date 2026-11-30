@@ -73,7 +73,7 @@
 * [RT-Thread](https://github.com/OpenNuvoton/sdk-bsp-numaker-hmi-ma35h0)
 * [NuWriter](https://github.com/OpenNuvoton/MA35D1_NuWriter)
 
-## N32905
+## N3290x
 * [Linux BSP](https://github.com/OpenNuvoton/N32905_Linux_BSP)
 * [Linux Applications](https://github.com/OpenNuvoton/N32905_Linux_Applications)
 * [Non-OS BSP](https://github.com/OpenNuvoton/N32905_NonOS_BSP)
